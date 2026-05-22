@@ -1,0 +1,116 @@
+:root{
+	--bg: #f3f4f6;
+	--card: #ffffff;
+	--muted: #6b7280;
+	--primary: #2563eb;
+}
+
+/* make sizing predictable so padding/margins behave symmetrically */
+*,
+*::before,
+*::after{
+	box-sizing: border-box;
+}
+
+html,body,#root{
+	height:100%;
+}
+
+body{
+	margin:0;
+	font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background:var(--bg);
+	color:#111827;
+}
+
+.app{
+	min-height:100vh;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	justify-content:center;
+	gap:16px;
+	padding:24px;
+}
+
+.controls{
+	display:flex;
+	gap:8px;
+}
+
+.btn{
+	padding:8px 14px;
+	border-radius:8px;
+	border:1px solid rgba(15,23,42,0.08);
+	background: rgba(15,23,42,0.03);
+	color: #0f172a;
+	cursor:pointer;
+	font-weight:700;
+	transition: background .12s ease, transform .06s ease, box-shadow .12s ease;
+}
+
+.btn:disabled{
+	opacity:0.6;
+	cursor:not-allowed;
+	background: rgba(15,23,42,0.02);
+	color: var(--muted);
+}
+
+.btn.primary{
+	background:var(--primary);
+	color:white;
+	border:none;
+	box-shadow:0 6px 18px rgba(37,99,235,0.12);
+}
+
+.btn:hover{ background: rgba(15,23,42,0.06); transform: translateY(-1px) }
+.btn:focus{ outline: 3px solid rgba(37,99,235,0.16); outline-offset:2px }
+.btn.primary:hover{ filter: brightness(0.95) }
+
+.quiz-box{
+	width:100%;
+	max-width:1000px;
+	background:var(--card);
+	border-radius:12px;
+	padding:24px;
+	box-shadow:0 8px 30px rgba(2,6,23,0.08);
+	display:flex;
+	flex-direction:column;
+	gap:12px;
+}
+
+.meta{
+	font-size:12px;
+	color:var(--muted);
+}
+
+.question{
+	font-size:18px;
+	font-weight:600;
+}
+
+.answer{
+	white-space:pre-wrap;
+	background:#f8fafc;
+	padding:12px;
+	border-radius:8px;
+	width:100%;
+	color:#111827;
+	border:1px solid #e6eef8;
+	max-height:50vh;
+	overflow:auto;
+	-webkit-overflow-scrolling: touch;
+	text-align: left;
+}
+
+/* thin scrollbar for answer box */
+.answer::-webkit-scrollbar{ width:10px }
+.answer::-webkit-scrollbar-thumb{ background: rgba(37,99,235,0.12); border-radius:8px }
+.answer::-webkit-scrollbar-track{ background: transparent }
+
+.actions{
+	display:flex;
+	gap:8px;
+	justify-content:flex-end;
+	margin-top:6px;
+}
