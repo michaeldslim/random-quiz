@@ -74,6 +74,20 @@ My experience includes:
 * background refetching,
 * and error/retry handling.`
   },
+  {
+    id: 6,
+    quiz: "What would you do if you encountered issues with your manager?",
+    answer: `I believe transparency is essential in any working relationship.
+If I had concerns about something my manager and I disagreed on, I would proactively seek a conversation to understand their reasoning and share my perspective respectfully.
+My goal would be to find common ground and ensure we're aligned on what's best for the team and the business.`
+  },
+  {
+    id: 7,
+    quiz: "Explain … a conflict with a fellow engineer and how did you handle it?",
+    answer: `In one of my recent projects, last year, I had a challenge while working on a legacy component that was scheduled for deprecation by the end of the year. My team, platform, and I agreed not to expand it. So spent some time, and I implemented the solution in the most efficient way to meet our project's scope. Basically, a user logs in for a certain period of time, blocks all the actions from each page. However, during code review, another team, appointment, wanted to reuse that component for their own project, which created a conflict because our goal was to avoid additional investment in something soon to be retired. 
+    
+To resolve this, I facilitated discussions between both teams, clarified our original decision, and explored alternatives. Eventually, we redesigned a few parts so I could share components. As a result, we found a compromise that supported their project, but we had to postpone QA testing, adding one more sprint.`
+  },
 ];
 
 export default popQuiz;
